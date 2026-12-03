@@ -229,7 +229,7 @@ python -m unittest discover -s tests
  
 ## SDAIA Academy GitHub Repository Link
  
-<[add the SDAIA Academy repository link required by the project instructions](https://github.com/SDAIAAcademy)>
+<https://github.com/SDAIAAcademy>
 Fatimah Aljeaithen 
-**My repository:** <[add your personal repository link](https://github.com/fatmabana311-oss/Agentic-Volunteer-Hours-Distribution-System)>
+**My repository:** <https://github.com/fatmabana311-oss/Agentic-Volunteer-Hours-Distribution-System)>
  
